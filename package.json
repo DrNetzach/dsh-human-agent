@@ -1,0 +1,63 @@
+{
+  "name": "dsh-human-agent",
+  "version": "0.5.1",
+  "private": true,
+  "description": "把用户当成候选小模型来评测的整活插件：spawn 一个人形子代理、派任务、记录真实响应耗时、打分出报告，输入框下方还有一个一键开局按钮。",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/verify.mjs && node test/client-sim.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "test/verify.mjs"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "human-in-the-loop",
+    "evaluation",
+    "整活"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:DrNetzach/dsh-human-agent.git"
+  },
+  "homepage": "https://github.com/DrNetzach/dsh-human-agent#readme",
+  "bugs": {
+    "url": "https://github.com/DrNetzach/dsh-human-agent/issues"
+  }
+}

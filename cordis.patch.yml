@@ -1,0 +1,13 @@
+# dsh-human-agent bundle patch: inserts one Host plugin row.
+#
+# The row's config is optional; everything below is the default.
+#   enabled: true          — register the "评测模式" system-prompt section
+#   candidateName: USER-7B — default codename for a newly spawned candidate
+#   defaultWaitSeconds     — how long human_assign waits before returning pending
+- insert:
+    - id: dsh-human-agent
+      name: 'dsh-human-agent'
+      config:
+        enabled: true
+        candidateName: USER-7B
+        defaultWaitSeconds: 600

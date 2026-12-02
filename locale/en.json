@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Human Sub-Agent · Model Bench",
+    "description": "Treats the user as a candidate small model: assign tasks, measure real response latency, score dimensions and write a report."
+  }
+}

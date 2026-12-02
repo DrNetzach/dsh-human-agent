@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2f45"/>
+      <stop offset="1" stop-color="#171a28"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- 圆滚滚的鱼身 -->
+  <ellipse cx="30" cy="36" rx="18" ry="14" fill="#7fd4e8"/>
+  <!-- 尾巴 -->
+  <path d="M47 29 L58 23 L55 36 L58 49 L47 43 Z" fill="#5bbcd4"/>
+  <!-- 女仆发带 -->
+  <path d="M15 24 Q30 14 45 24" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="30" cy="18" r="3" fill="#ffd6e7"/>
+  <!-- 眼睛 -->
+  <circle cx="24" cy="34" r="4" fill="#12212b"/>
+  <circle cx="37" cy="34" r="4" fill="#12212b"/>
+  <circle cx="25.4" cy="32.6" r="1.4" fill="#ffffff"/>
+  <circle cx="38.4" cy="32.6" r="1.4" fill="#ffffff"/>
+  <!-- 嘟嘴 -->
+  <ellipse cx="30.5" cy="43" rx="3.4" ry="2.6" fill="#12212b"/>
+  <!-- 评测刻度 -->
+  <path d="M12 55 H20 M24 55 H32 M36 55 H44 M48 55 H56" stroke="#8f9bb3" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,10 @@
+node_modules/
+backup-*/
+*.log
+.DS_Store
+Thumbs.db
+.env
+
+# 插件运行期数据（正常落在 ~/.dsh/human-agent，不在仓库里）
+state.json
+reports/

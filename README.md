@@ -123,5 +123,5 @@ npm test
 
 ## 许可
 
-`package.json` 声明为 MIT。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）；`package.json` 的 `license` 字段为 `SEE LICENSE IN LICENSE`。这是源码可用许可，不是 OSI 认可的开源许可。
 

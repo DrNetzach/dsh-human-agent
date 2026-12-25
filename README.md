@@ -123,5 +123,7 @@ npm test
 
 ## 许可
 
-本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）；`package.json` 的 `license` 字段为 `SEE LICENSE IN LICENSE`。这是源码可用许可，不是 OSI 认可的开源许可。
+本项目采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（SPDX：`LicenseRef-MITNC-1.1`）；`package.json` 的 `license` 字段为 `SEE LICENSE IN LICENSE`。这是源码可用许可，不是 OSI 认可的开源许可。
+
+此前已按 MIT 或 MITNC-1.0 发布的副本仍保有原许可。新版的排除条件以 LICENSE 第 2 条为准。
 
